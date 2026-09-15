@@ -1,26 +1,63 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+    --color-primary: #3b82f6;
+    --color-secondary: #1e40af;
+    --color-accent: #e0f2fe;
+    --color-background: #ffffff;
+    --color-text: #1e293b;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+@custom-variant dark (&:where(.dark, [data-theme='dark'] *));
+@custom-variant theme-blue (&:where(.theme-blue, [data-theme='theme-blue'] *));
+@custom-variant theme-red (&:where(.theme-red, [data-theme='theme-red'] *));
+
+.dark {
+    --color-primary: #ff0008;
+    --color-secondary: #334155;
+    --color-accent: #64748b;
+    --color-background: #0f172a;
+    --color-text: #f1f5f9;
+
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.theme-blue {
+    --color-primary: #3b82f6;
+    --color-secondary: #1e40af;
+    --color-accent: #e0f2fe;
+    --color-background: #eff6ff;
+    --color-text: #1e293b;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.theme-red {
+    --color-primary: #ff0008;
+    --color-secondary: #334155;
+    --color-accent: #64748b;
+    --color-background: #0f172a;
+    --color-text: #f1f5f9;
 }
+
+
+/*@custom-variant light {*/
+/*    --color-primary: #1e293b;*/
+/*    --color-secondary: #334155;*/
+/*    --color-accent: #64748b;*/
+/*    --color-background: #0f172a;*/
+/*    --color-text: #f1f5f9;*/
+/*}*/
+
+/*@custom-variant dark {*/
+/*    --color-primary: #1e293b;*/
+/*    --color-secondary: #334155;*/
+/*    --color-accent: #64748b;*/
+/*    --color-background: #0f172a;*/
+/*    --color-text: #f1f5f9;*/
+/*}*/
+
+/*@custom-variant theme-blue {*/
+/*    --color-primary: #e60303;*/
+/*    --color-secondary: #1e40af;*/
+/*    --color-accent: #e0f2fe;*/
+/*    --color-background: #0068ef;*/
+/*    --color-text: #1e293b;*/
+/*}*/
