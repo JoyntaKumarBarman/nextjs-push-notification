@@ -14,8 +14,6 @@
 
 
 
-
-
 export const webInfo = {
     vapidKey: process.env.NEXT_PUBLIC_FIREBASE_VAPID_KEY,
 };
